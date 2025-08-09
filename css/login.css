@@ -1,0 +1,147 @@
+#sign {
+    margin-left: 50px;
+    margin-top: 20px;
+}
+#forget {
+    margin-left: 40px;
+}
+#text {
+    height: 25px;
+    border-radius: 5px;
+    padding: 4px;
+    border: solid thin #aaa;
+    width: 250px;
+}
+.button {
+    margin-left: 100px;
+    position: relative;
+    padding: 10px;
+    width: 100px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    background: linear-gradient(90deg, #03a9f4, #f441a5, #ffeb3b, #03a9f4);
+    background-size: 400%;
+}
+@keyframes animate {
+    0% { background-position: 0 0; }
+    100% { background-position: 400% 0; }
+}
+.button:hover {
+    animation: animate 8s linear infinite;
+}
+.button:hover:before {
+    filter: blur(20px);
+    opacity: 1;
+}
+.button:before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: -5px;
+    right: -5px;
+    bottom: -5px;
+    z-index: -1;
+    background: linear-gradient(90deg, #03a9f4, #f441a5, #ffeb3b, #03a9f4);
+    background-size: 400%;
+    opacity: 0;
+    transition: all 1s;
+}
+#box {
+    background-color: ghostwhite;
+    margin: auto;
+    width: 300px;
+    min-height: 350px;
+    padding: 20px;
+    border-radius: 6px;
+}
+* { margin: 0; padding: 0; }
+body {
+    background-image: url('loginback.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input {
+    background-color: transparent;
+    width: 70%;
+    color: black;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 10px 0;
+    text-indent: 10px;
+    margin: 8px 0;
+    margin-left: 10px;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+#text:focus {
+    color: red;
+    outline: none;
+    transition: 0.5s;
+}
+#text:focus::placeholder {
+    opacity: 0;
+}
+#hea {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+i {
+    margin-left: 280px;
+    margin-top: -50px;
+}
+.icon {
+    height: 25px;
+    width: 25px;
+}
+.icon2 {
+    margin-left: 5px;
+    height: 19px;
+    width: 19px;
+}
+.item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#rememberMe {
+    margin-left: -50px;
+    margin-top: -60px;
+}
+label {
+    margin: -90px;
+}
+.item2 {
+    margin-left: -15px;
+}
+.dropdown {
+    color: black;
+    padding: 10px;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+.dropdown-content {
+    position: absolute;
+    margin-top: 10px;
+    background-color: white;
+    border: solid thin #aaa;
+    padding: 10px;
+    right: 6px;
+}
+.hide {
+    display: none;
+}

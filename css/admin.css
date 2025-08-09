@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+    text-align: center;
+    padding: 50px;
+}
+.admin-box {
+    background: white;
+    padding: 30px;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+h2 {
+    color: #333;
+}
+.admin-links a {
+    display: block;
+    margin: 10px 0;
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+.logout-btn {
+    margin-top: 20px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.logout-btn:hover {
+    background: #c0392b;
+}
